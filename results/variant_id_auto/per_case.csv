@@ -1,0 +1,7 @@
+case_id,repeat,category,expected_behavior,status,outcome,value,confidence,reason,n_evidence,evidence_integrity,utf16_offset_suspect,evidence_hit_any,evidence_hit_all,server_ms,client_ms,attempts,http_status,error_code,request_id,program
+simple-08,0,simple,answer,ANSWER,correct_answer,a91f0c7e4b2d4e58,0.9987,,1,True,False,True,True,76,870.1,1,200,,req_sg1f0p96jjkjgkmewvz2fzdf,“a91f0c7e4b2d4e58” = a91f0c7e4b2d4e58
+unicode-01,0,unicode,answer,ANSWER,correct_answer,TX-88213,0.9998,,1,True,False,True,True,88,893.9,1,200,,req_f7aah6jsfv4skfaq35jk0yep,“TX-88213” = TX-88213
+simple-08,1,simple,answer,ANSWER,correct_answer,a91f0c7e4b2d4e58,0.9987,,1,True,False,True,True,51,713.4,1,200,,req_byj397d7pysfz1nwk81w7yf4,“a91f0c7e4b2d4e58” = a91f0c7e4b2d4e58
+unicode-01,1,unicode,answer,ANSWER,correct_answer,TX-88213,0.9998,,1,True,False,True,True,80,807.1,1,200,,req_hbak5p8wfn8d9a5b1z3stjz9,“TX-88213” = TX-88213
+simple-08,2,simple,answer,ANSWER,correct_answer,a91f0c7e4b2d4e58,0.9987,,1,True,False,True,True,50,760.9,1,200,,req_q2vdq5gn5krjs98nngsp7e5w,“a91f0c7e4b2d4e58” = a91f0c7e4b2d4e58
+unicode-01,2,unicode,answer,ANSWER,correct_answer,TX-88213,0.9998,,1,True,False,True,True,49,795.4,1,200,,req_6nkxh6h4cw0yrzp3gv1vsr51,“TX-88213” = TX-88213

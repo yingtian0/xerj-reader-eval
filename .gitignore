@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.pytest_cache/
+# live results are committed deliberately; mock output is not
+results/mock/
+reports/evaluation_MOCK.md
+results/smoke/

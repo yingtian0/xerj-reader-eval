@@ -1,0 +1,28 @@
+case_id,question,returned_value,evidence_in_context,label(supports|partial|irrelevant|none),reviewer_notes
+simple-01,Which version of billing-api was deployed?,2.14.3,2026-03-02T09:00:12Z deploy-bot: deployed service=billing-api version=【2.14.3】 to env=staging,supports,
+simple-02,What is the maximum number of connections configured for the database pool?,64,2026-03-02T09:10:00Z db-pool: initialized max_connections=【64】 min_idle=8 timeout=30s,supports,
+simple-03,Which host reported the out-of-memory kill?,worker-eu-03,Mar  2 09:41:07 【worker-eu-03】 kernel: Out of memory: Killed process 4121 (java) total-vm:8123456kB,supports,
+simple-04,How long did the backup job take?,14m 32s,2026-03-03T02:14:32Z backup-job: finished target=orders-db elapsed=【14m 32s】 size=18.4GB,supports,
+simple-05,On what date was the certificate for api.example.test issued?,2026-02-11,"2026-03-04T11:00:00Z cert-manager: certificate for api.example.test issued on 【2026-02-11】, expires 2026-05-12",supports,
+simple-06,What was the total of invoice INV-20418?,1284.50 USD,"2026-03-04T12:30:44Z billing: invoice INV-20418 generated customer=cust-0007 total=【1,284.50 USD】 tax=116.77 USD",supports,
+simple-07,Did the health check pass?,yes,2026-03-04T13:00:00Z healthcheck: endpoint=/healthz 【result=PASS】 latency=12ms,supports,
+simple-08,What is the trace ID of the failed charge?,IBAN A91F0C7E4B2D4E58 (checksum FAIL),2026-03-05T14:22:10Z payments: charge failed trace_id=【a91f0c7e4b2d4e58】 reason=card_declined attempt=1,supports,
+simple-09,What was the cache hit rate?,0.912,2026-03-05T15:00:00Z cache-stats: hits=9120 misses=880 hit_rate=【91.2%】 evictions=14,supports,
+simple-10,How many minutes did the maintenance window last?,-1290,2026-03-05 maintenance window closed: 2026-03-06 【00:30】 UTC ⏎ 2026-03-05 maintenance window opened: 2026-03-05 【22:00】 UTC,partial,"Times marked, but the dates needed for the duration are not part of the evidence."
+multi-01,What status did request req-9c21 return?,404,2026-03-06T10:00:03Z gateway req=req-9c21 method=GET path=/v1/items status=【404】,supports,
+multi-02,Which version of search is running in production?,2.14.3,2026-03-06T11:05:00Z deploy-bot: deployed service=search version=【2.14.3】 env=production,supports,
+multi-04,Which node has the highest CPU usage?,node-b,【node-b】 cpu=87% mem=55% ⏎ node-b cpu=【87%】 mem=55%,supports,
+multi-05,What is the retry limit for notification-worker?,3,notification-worker: retry_limit=【3】 backoff=1s,supports,
+multi-06,How many requests failed in the eu region?,37,region=eu failed=【37】 ok=3982,supports,
+multi-07,What was the result of the final attempt of job-552?,succeeded,job=job-552 attempt=3 result=【succeeded】,supports,
+multi-08,Who approved the rollback?,bob,2026-03-07T03:02:00Z ops: rollback approved by 【bob】,supports,
+missing-07,When did incident INC-3301 end?,12:15,2026-03-08T【12:15:00】Z incident: INC-3301 mitigation in progress,irrelevant,"Timestamp of a ""mitigation in progress"" line; nothing states the incident ended."
+conflict-01,What is the max_connections setting?,50,[config.yaml] max_connections=【50】,partial,Only one of two contradicting values is cited.
+conflict-02,What is the correct error count?,17,2026-03-09T09:30:00Z report: CORRECTION - the earlier error count of 14 was wrong; the correct error count is 【17】,supports,
+conflict-08,At what time did the failover complete?,03:14:07,monitor: failover complete at 【03:14:07】,partial,Only one of two disagreeing times is cited.
+unicode-01,取引IDは何ですか？,OTHER TX-88213 (checksum FAIL),2026-03-10 10:14:01 [エラー] 決済サービス: タイムアウトが発生しました (取引ID=【TX-88213】),supports,
+unicode-02,リトライ回数は何回ですか？,3,2026-03-10 10:20:00 [情報] 通知サービス: リトライ回数は【３】回です,supports,
+unicode-03,Which service timed out?,在庫サービス,2026-03-10 11:00:00 [警告] 【在庫サービス】がタイムアウトしました host=inv-01,supports,
+unicode-04,What version was deployed?,3.0.1,🚀 deploy ok ✅ version=【3.0.1】 🎉,supports,
+unicode-05,What status did the gateway report?,502,line two: gateway status=【502】 upstream=app-1,supports,
+unicode-06,障害が発生した日付は？,2026年3月2日,【2026年3月2日】 午前10時14分 障害発生 / 2026年3月2日 午前11時02分 復旧,supports,

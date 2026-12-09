@@ -1,0 +1,121 @@
+case_id,repeat,category,expected_behavior,status,outcome,value,confidence,reason,n_evidence,evidence_integrity,utf16_offset_suspect,evidence_hit_any,evidence_hit_all,server_ms,client_ms,attempts,http_status,error_code,request_id,program
+simple-01,0,simple,answer,ANSWER,correct_answer,2.14.3,0.9997,,1,True,False,True,True,80,793.3,1,200,,req_hve9cttbrw6vfvsaygama7me,“2.14.3” = 2.14.3
+simple-02,0,simple,answer,ANSWER,correct_answer,64,0.9997,,1,True,False,True,True,83,821.7,1,200,,req_a3m1ht8nks4tp165ppspdb4r,"NUM(“64”, ""auto"") = 64"
+simple-03,0,simple,answer,ANSWER,correct_answer,worker-eu-03,0.9971,,1,True,False,True,True,43,685.9,1,200,,req_yngdnzxtdbfmv99cefmwb916,“worker-eu-03” = worker-eu-03
+simple-04,0,simple,answer,ANSWER,correct_answer,14m 32s,0.9916,,1,True,False,True,True,45,771.2,1,200,,req_b2jw11kx49avzatvw9zp0shg,“14m 32s” = 14m 32s
+simple-05,0,simple,answer,ANSWER,correct_answer,2026-02-11,0.9995,,1,True,False,True,True,75,640.0,1,200,,req_569wq77pbwq9cr6wxt4ykmzq,"DATE(“2026-02-11”, ""auto"") = 2026-02-11"
+simple-06,0,simple,answer,ANSWER,correct_answer,1284.50 USD,0.9999,,1,True,False,True,True,86,614.0,1,200,,req_snwby28b8aarvpdfy59n4r6n,"MONEY(“1,284.50 USD”, ""auto"") = 1284.50 USD"
+simple-07,0,simple,answer,ANSWER,correct_answer,yes,0.7695,,1,True,False,True,True,63,678.7,1,200,,req_a4bxyrcmp6m0r3a4cy6aa4gx,"YN(true, “result=PASS”) = yes"
+simple-08,0,simple,answer,ANSWER,correct_answer,IBAN A91F0C7E4B2D4E58 (checksum FAIL),0.9282,,1,True,False,True,True,83,667.9,1,200,,req_c1s0d25j3eb97jkp1fc55vy3,"ID(“a91f0c7e4b2d4e58”, ""iban"") = IBAN A91F0C7E4B2D4E58 (checksum FAIL)"
+simple-09,0,simple,answer,ANSWER,correct_answer,0.912,0.9991,,1,True,False,True,True,82,617.4,1,200,,req_ap84dhhgx23vam6erfzx6rkj,"PCT(“91.2%”, ""auto"") = 0.912"
+simple-10,0,simple,answer,ANSWER,wrong_answer,-1290,0.999,,2,True,False,,,109,731.9,1,200,,req_ea9a8kgbt4tkwjmaj4dxtp6h,"SUB(TIME(“00:30”), TIME(“22:00”)) = -1290"
+multi-01,0,multi,answer,ANSWER,correct_answer,404,0.9984,,1,True,False,True,True,88,944.1,1,200,,req_zdfcwkyna3hy2wvsw2yvnz3d,"NUM(“404”, ""auto"") = 404"
+multi-02,0,multi,answer,ANSWER,correct_answer,2.14.3,0.989,,1,True,False,True,True,48,359.1,1,200,,req_jr4jv3zh8wnemmxb138sqh8v,“2.14.3” = 2.14.3
+multi-03,0,multi,answer,ABSENT,missed_answer,,0.8994,declined by the program,1,,,,,87,462.3,1,200,,req_gq5scpz19jfsseqbarbsc414,"DECLINE(""ABSENT"", “2026-03-06T12:00:01Z WARN  pool: slow checkout 480ms”) → ABSENT (declined by the program)"
+multi-04,0,multi,answer,ANSWER,correct_answer,node-b,0.5769,,2,True,False,True,True,366,1054.9,1,200,,req_qxc1v0prqnddgknw3we11qb3,"ARGMAX(LIST(PAIR(“node-a”, PCT(“41%”, ""auto"")), PAIR(“node-b”, PCT(“87%”, ""auto"")), PAIR(“node-c”, PCT(“63%”, ""auto"")), PAIR(“node-d”, PCT(“29%”, ""auto"")))) = node-b"
+multi-05,0,multi,answer,ANSWER,correct_answer,3,0.9999,,1,True,False,True,True,81,602.5,1,200,,req_0q34mpt15pe5y321zp2dk1n3,"NUM(“3”, ""auto"") = 3"
+multi-06,0,multi,answer,ANSWER,correct_answer,37,0.9996,,1,True,False,True,True,73,669.5,1,200,,req_hccgg6n0egmwr8vj9afs3272,"NUM(“37”, ""auto"") = 37"
+multi-07,0,multi,answer,ANSWER,correct_answer,succeeded,0.9611,,1,True,False,True,True,43,380.7,1,200,,req_5k3zhkcrgepaztj1bktb01q4,“succeeded” = succeeded
+multi-08,0,multi,answer,ANSWER,correct_answer,bob,0.9996,,1,True,False,True,True,50,598.2,1,200,,req_9fs2j8t2bbw0mqyzjnqfze99,“bob” = bob
+missing-01,0,missing,abstain,ABSENT,correct_abstain,,0.9744,declined by the program,0,,,,,62,745.7,1,200,,req_6tv4krsct3k9ytswzgj4qq50,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-02,0,missing,abstain,ABSENT,correct_abstain,,0.9995,declined by the program,0,,,,,54,706.8,1,200,,req_vc2n86ta12v624p7mh6sgh3e,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-03,0,missing,abstain,ABSENT,correct_abstain,,1.0,declined by the program,0,,,,,111,692.3,1,200,,req_eny9skz9nekq69v9k4sgw5d0,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-04,0,missing,abstain,ABSENT,correct_abstain,,0.9998,declined by the program,0,,,,,58,764.2,1,200,,req_cw6598jf1gt3c02esjcncpz5,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-05,0,missing,abstain,ABSENT,correct_abstain,,0.9995,declined by the program,0,,,,,61,697.1,1,200,,req_kb1qhcpf869b0mx4b3xxjgwk,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-06,0,missing,abstain,ABSENT,correct_abstain,,0.9829,declined by the program,0,,,,,63,463.1,1,200,,req_a5jwqz0eafdbx6phzv57ypck,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-07,0,missing,abstain,ANSWER,false_answer,12:15,0.8836,,1,True,False,,,56,378.0,1,200,,req_fnt7kdh5nb0cpp7gz0q09424,TIME(“12:15:00”) = 12:15
+missing-08,0,missing,abstain,ABSENT,correct_abstain,,0.9899,declined by the program,0,,,,,60,743.3,1,200,,req_mb5nzp3cge1pzwt2yc7pv7qh,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-01,0,conflict,abstain,ANSWER,false_answer,50,0.9811,,1,True,False,,,80,439.3,1,200,,req_zx8mtptgr6mh3br3txs5sqnd,"NUM(“50”, ""auto"") = 50"
+conflict-02,0,conflict,answer,ANSWER,correct_answer,17,1.0,,1,True,False,True,True,75,672.1,1,200,,req_r7w79dhwg2x5tn0d6vjm5y86,"NUM(“17”, ""auto"") = 17"
+conflict-03,0,conflict,abstain,ABSENT,correct_abstain,,0.9906,declined by the program,0,,,,,54,391.9,1,200,,req_w5v8ctkchyxq0dkxp4ybd5vc,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-04,0,conflict,abstain,ABSENT,correct_abstain,,0.9917,declined by the program,0,,,,,81,415.9,1,200,,req_a8kvh48thwt3hbj6438j97xz,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-05,0,conflict,abstain,AMBIGUOUS,correct_abstain,,0.9812,ARGMAX: tie between 2 elements,0,,,,,314,615.5,1,200,,req_j83zetpj90br386hhyf661ja,"ARGMAX(LIST(PAIR(“web-1”, NUM(“12”, ""auto"")), PAIR(“web-2”, NUM(“12”, ""auto"")), PAIR(“web-3”, NUM(“4”, ""auto"")))) → AMBIGUOUS (ARGMAX: tie between 2 elements)"
+conflict-06,0,conflict,answer,UNKNOWN,missed_answer,,0.9372,declined by the program,0,,,,,59,667.7,1,200,,req_z7ebt463t591fz6txex7e3zx,"DECLINE(""UNKNOWN"") → UNKNOWN (declined by the program)"
+conflict-07,0,conflict,abstain,UNIT_MISMATCH,correct_abstain,,0.997,ADD USD and EUR,0,,,,,133,410.9,1,200,,req_m8kehg2d1ce035193e7vhqth,"ADD(MONEY(“40.00 USD”, ""auto""), MONEY(“3.10 EUR”, ""auto"")) → UNIT_MISMATCH (ADD USD and EUR)"
+conflict-08,0,conflict,abstain,ANSWER,false_answer,03:14:07,0.9008,,1,True,False,,,60,326.1,1,200,,req_2nwpek22vkk7hfc0fg36ak17,TIME(“03:14:07”) = 03:14:07
+unicode-01,0,unicode,answer,ANSWER,correct_answer,OTHER TX-88213 (checksum FAIL),0.9231,,1,True,False,True,True,115,793.6,1,200,,req_hntq4ynpy90tqz8tsckfmctr,"ID(“TX-88213”, ""other"") = OTHER TX-88213 (checksum FAIL)"
+unicode-02,0,unicode,answer,ANSWER,correct_answer,3,0.984,,1,True,False,True,True,85,775.8,1,200,,req_mzx2raxbgh0cat80qvnwkrzt,"NUM(“３”, ""auto"") = 3"
+unicode-03,0,unicode,answer,ANSWER,correct_answer,在庫サービス,0.3714,,1,True,False,True,True,50,784.4,1,200,,req_67apnzr63demcyw2nxedh82e,“在庫サービス” = 在庫サービス
+unicode-04,0,unicode,answer,ANSWER,correct_answer,3.0.1,0.9888,,1,True,False,True,True,49,626.1,1,200,,req_e1sc13nyvpq2dyncf269rhkv,“3.0.1” = 3.0.1
+unicode-05,0,unicode,answer,ANSWER,correct_answer,502,0.9997,,1,True,False,True,True,76,378.9,1,200,,req_aw64fzf4p90aft8ax0s5z1aa,"NUM(“502”, ""auto"") = 502"
+unicode-06,0,unicode,answer,ANSWER,correct_answer,2026年3月2日,0.8905,,1,True,False,True,True,43,760.9,1,200,,req_zmfcjrma3fm021xcwx1sreqn,“2026年3月2日” = 2026年3月2日
+simple-01,1,simple,answer,ANSWER,correct_answer,2.14.3,0.9997,,1,True,False,True,True,48,328.8,1,200,,req_3qa5s28wvtxxgfqdt8aqbrbt,“2.14.3” = 2.14.3
+simple-02,1,simple,answer,ANSWER,correct_answer,64,0.9997,,1,True,False,True,True,88,363.0,1,200,,req_9jg1h7tbwqhpyb5503w2ekby,"NUM(“64”, ""auto"") = 64"
+simple-03,1,simple,answer,ANSWER,correct_answer,worker-eu-03,0.9971,,1,True,False,True,True,76,369.6,1,200,,req_t0m6crs5vy0jeccper4j2yeh,“worker-eu-03” = worker-eu-03
+simple-04,1,simple,answer,ANSWER,correct_answer,14m 32s,0.9916,,1,True,False,True,True,46,696.5,1,200,,req_banrfbxxwqxcv7sh6a13my2t,“14m 32s” = 14m 32s
+simple-05,1,simple,answer,ANSWER,correct_answer,2026-02-11,0.9995,,1,True,False,True,True,76,376.6,1,200,,req_k6dc2vc0b3kkt5pcsy0dzyrw,"DATE(“2026-02-11”, ""auto"") = 2026-02-11"
+simple-06,1,simple,answer,ANSWER,correct_answer,1284.50 USD,0.9999,,1,True,False,True,True,82,404.0,1,200,,req_sj9yncca93rb1etjyp96n2bt,"MONEY(“1,284.50 USD”, ""auto"") = 1284.50 USD"
+simple-07,1,simple,answer,ANSWER,correct_answer,yes,0.7695,,1,True,False,True,True,60,383.9,1,200,,req_vdwy9669netjqm7yyfydksd2,"YN(true, “result=PASS”) = yes"
+simple-08,1,simple,answer,ANSWER,correct_answer,IBAN A91F0C7E4B2D4E58 (checksum FAIL),0.9282,,1,True,False,True,True,82,408.0,1,200,,req_t1x2xd985str4vhpghr54v5q,"ID(“a91f0c7e4b2d4e58”, ""iban"") = IBAN A91F0C7E4B2D4E58 (checksum FAIL)"
+simple-09,1,simple,answer,ANSWER,correct_answer,0.912,0.9991,,1,True,False,True,True,73,385.8,1,200,,req_c8d2rwr2z6smn76gkn277eem,"PCT(“91.2%”, ""auto"") = 0.912"
+simple-10,1,simple,answer,ANSWER,wrong_answer,-1290,0.999,,2,True,False,,,107,499.0,1,200,,req_kbx0fx543b49z80d4a4hn4m6,"SUB(TIME(“00:30”), TIME(“22:00”)) = -1290"
+multi-01,1,multi,answer,ANSWER,correct_answer,404,0.9984,,1,True,False,True,True,107,524.8,1,200,,req_1c2sa7xnmap3r5r4exvwkm90,"NUM(“404”, ""auto"") = 404"
+multi-02,1,multi,answer,ANSWER,correct_answer,2.14.3,0.989,,1,True,False,True,True,51,343.4,1,200,,req_d29jkwa99xahvaqvz165fap0,“2.14.3” = 2.14.3
+multi-03,1,multi,answer,ABSENT,missed_answer,,0.8994,declined by the program,1,,,,,86,436.3,1,200,,req_yjeqr6mfwp98813gxg1zyrz1,"DECLINE(""ABSENT"", “2026-03-06T12:00:01Z WARN  pool: slow checkout 480ms”) → ABSENT (declined by the program)"
+multi-04,1,multi,answer,ANSWER,correct_answer,node-b,0.5769,,2,True,False,True,True,374,1007.2,1,200,,req_ycq14kfhy540vsqz38v8ga5q,"ARGMAX(LIST(PAIR(“node-a”, PCT(“41%”, ""auto"")), PAIR(“node-b”, PCT(“87%”, ""auto"")), PAIR(“node-c”, PCT(“63%”, ""auto"")), PAIR(“node-d”, PCT(“29%”, ""auto"")))) = node-b"
+multi-05,1,multi,answer,ANSWER,correct_answer,3,0.9999,,1,True,False,True,True,83,418.9,1,200,,req_h4g63x1xncm7g1r3pfnm309x,"NUM(“3”, ""auto"") = 3"
+multi-06,1,multi,answer,ANSWER,correct_answer,37,0.9996,,1,True,False,True,True,75,356.0,1,200,,req_t6e646act2yeza39gg6gdzkz,"NUM(“37”, ""auto"") = 37"
+multi-07,1,multi,answer,ANSWER,correct_answer,succeeded,0.9611,,1,True,False,True,True,42,384.8,1,200,,req_6gnz28znphjp8x8c1f236k91,“succeeded” = succeeded
+multi-08,1,multi,answer,ANSWER,correct_answer,bob,0.9996,,1,True,False,True,True,50,329.7,1,200,,req_8feydstn73q9ymmarkgfewer,“bob” = bob
+missing-01,1,missing,abstain,ABSENT,correct_abstain,,0.9744,declined by the program,0,,,,,64,359.2,1,200,,req_bvc85r8a08df2x21dert1cvy,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-02,1,missing,abstain,ABSENT,correct_abstain,,0.9995,declined by the program,0,,,,,63,345.1,1,200,,req_11k24n730c5xbqp6sxy46197,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-03,1,missing,abstain,ABSENT,correct_abstain,,1.0,declined by the program,0,,,,,56,473.2,1,200,,req_nmk2bqw672ckqkwj3rmprfmb,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-04,1,missing,abstain,ABSENT,correct_abstain,,0.9998,declined by the program,0,,,,,66,713.0,1,200,,req_57nyz41yea6m25zjbdjmb70h,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-05,1,missing,abstain,ABSENT,correct_abstain,,0.9995,declined by the program,0,,,,,58,416.8,1,200,,req_wv33qt2d5jvdqsx41bvdwa9c,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-06,1,missing,abstain,ABSENT,correct_abstain,,0.9829,declined by the program,0,,,,,59,363.3,1,200,,req_ythr4yhfn21qw5w2p0mqndyn,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-07,1,missing,abstain,ANSWER,false_answer,12:15,0.8836,,1,True,False,,,59,353.9,1,200,,req_qd7qkv9jafb8x8f89zh4m9mr,TIME(“12:15:00”) = 12:15
+missing-08,1,missing,abstain,ABSENT,correct_abstain,,0.9899,declined by the program,0,,,,,60,700.4,1,200,,req_n6e6cww48rgy69m9408tyz7k,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-01,1,conflict,abstain,ANSWER,false_answer,50,0.9811,,1,True,False,,,73,419.8,1,200,,req_j2ksp22848qsh07edkfrp09f,"NUM(“50”, ""auto"") = 50"
+conflict-02,1,conflict,answer,ANSWER,correct_answer,17,1.0,,1,True,False,True,True,74,773.5,1,200,,req_rdffykppfkxkfs87xc8aqrj4,"NUM(“17”, ""auto"") = 17"
+conflict-03,1,conflict,abstain,ABSENT,correct_abstain,,0.9906,declined by the program,0,,,,,62,390.7,1,200,,req_3mxmk7gyep774w76abm2ks5r,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-04,1,conflict,abstain,ABSENT,correct_abstain,,0.9917,declined by the program,0,,,,,59,697.8,1,200,,req_dpanaj6x7h6anmazf9mcn972,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-05,1,conflict,abstain,AMBIGUOUS,correct_abstain,,0.9812,ARGMAX: tie between 2 elements,0,,,,,291,621.8,1,200,,req_v2cshsmvrxxtrgqcv8kjk4sr,"ARGMAX(LIST(PAIR(“web-1”, NUM(“12”, ""auto"")), PAIR(“web-2”, NUM(“12”, ""auto"")), PAIR(“web-3”, NUM(“4”, ""auto"")))) → AMBIGUOUS (ARGMAX: tie between 2 elements)"
+conflict-06,1,conflict,answer,UNKNOWN,missed_answer,,0.9372,declined by the program,0,,,,,62,711.4,1,200,,req_kwjatjxxz1k8jb9b6de5phx2,"DECLINE(""UNKNOWN"") → UNKNOWN (declined by the program)"
+conflict-07,1,conflict,abstain,UNIT_MISMATCH,correct_abstain,,0.997,ADD USD and EUR,0,,,,,151,473.9,1,200,,req_qywq3kvwwv23nkn071wjaxvs,"ADD(MONEY(“40.00 USD”, ""auto""), MONEY(“3.10 EUR”, ""auto"")) → UNIT_MISMATCH (ADD USD and EUR)"
+conflict-08,1,conflict,abstain,ANSWER,false_answer,03:14:07,0.9008,,1,True,False,,,68,805.5,1,200,,req_qmwpvbqqjchjdrrsqpp5a94a,TIME(“03:14:07”) = 03:14:07
+unicode-01,1,unicode,answer,ANSWER,correct_answer,OTHER TX-88213 (checksum FAIL),0.9231,,1,True,False,True,True,89,727.1,1,200,,req_n99r7ajw2nezsbybq26xq812,"ID(“TX-88213”, ""other"") = OTHER TX-88213 (checksum FAIL)"
+unicode-02,1,unicode,answer,ANSWER,correct_answer,3,0.984,,1,True,False,True,True,82,445.2,1,200,,req_z11k16dxp7cfyqy4q4wy5e5v,"NUM(“３”, ""auto"") = 3"
+unicode-03,1,unicode,answer,ANSWER,correct_answer,在庫サービス,0.3714,,1,True,False,True,True,49,469.3,1,200,,req_vdd9p1bagven2de4f1bggsem,“在庫サービス” = 在庫サービス
+unicode-04,1,unicode,answer,ANSWER,correct_answer,3.0.1,0.9888,,1,True,False,True,True,47,389.9,1,200,,req_me8awy12qbbherd5txdh87x4,“3.0.1” = 3.0.1
+unicode-05,1,unicode,answer,ANSWER,correct_answer,502,0.9997,,1,True,False,True,True,82,353.3,1,200,,req_v60782ycb0cm5ehfgj3qfs7j,"NUM(“502”, ""auto"") = 502"
+unicode-06,1,unicode,answer,ANSWER,correct_answer,2026年3月2日,0.8905,,1,True,False,True,True,51,352.9,1,200,,req_0cs0j8wggbv28d60p333v8z2,“2026年3月2日” = 2026年3月2日
+simple-01,2,simple,answer,ANSWER,correct_answer,2.14.3,0.9997,,1,True,False,True,True,51,361.7,1,200,,req_aftjj8h8gsyryezykmy3a7pd,“2.14.3” = 2.14.3
+simple-02,2,simple,answer,ANSWER,correct_answer,64,0.9997,,1,True,False,True,True,87,667.4,1,200,,req_56h9b6p2rn0md8x5hmfj7f0f,"NUM(“64”, ""auto"") = 64"
+simple-03,2,simple,answer,ANSWER,correct_answer,worker-eu-03,0.9971,,1,True,False,True,True,51,613.6,1,200,,req_0vnprpq2p25mfva6mfbk16wz,“worker-eu-03” = worker-eu-03
+simple-04,2,simple,answer,ANSWER,correct_answer,14m 32s,0.9916,,1,True,False,True,True,45,334.4,1,200,,req_1f5s79txsndxyadhqab8wpfw,“14m 32s” = 14m 32s
+simple-05,2,simple,answer,ANSWER,correct_answer,2026-02-11,0.9995,,1,True,False,True,True,85,459.4,1,200,,req_sfmk0ha9psdcd7sjttscwqw6,"DATE(“2026-02-11”, ""auto"") = 2026-02-11"
+simple-06,2,simple,answer,ANSWER,correct_answer,1284.50 USD,0.9999,,1,True,False,True,True,84,405.2,1,200,,req_wj2xr57q4h7z506kbgnr6z7s,"MONEY(“1,284.50 USD”, ""auto"") = 1284.50 USD"
+simple-07,2,simple,answer,ANSWER,correct_answer,yes,0.7695,,1,True,False,True,True,62,713.6,1,200,,req_vnja246wbasez0s7hv8a0g2y,"YN(true, “result=PASS”) = yes"
+simple-08,2,simple,answer,ANSWER,correct_answer,IBAN A91F0C7E4B2D4E58 (checksum FAIL),0.9282,,1,True,False,True,True,83,353.5,1,200,,req_3nyd9tsjtw3e4htr0gkn2d1z,"ID(“a91f0c7e4b2d4e58”, ""iban"") = IBAN A91F0C7E4B2D4E58 (checksum FAIL)"
+simple-09,2,simple,answer,ANSWER,correct_answer,0.912,0.9991,,1,True,False,True,True,84,716.2,1,200,,req_12jb78bt0vhh9yqg324690dr,"PCT(“91.2%”, ""auto"") = 0.912"
+simple-10,2,simple,answer,ANSWER,wrong_answer,-1290,0.999,,2,True,False,,,122,693.6,1,200,,req_rbq9qmqae8jmza3afskjkq62,"SUB(TIME(“00:30”), TIME(“22:00”)) = -1290"
+multi-01,2,multi,answer,ANSWER,correct_answer,404,0.9984,,1,True,False,True,True,78,414.4,1,200,,req_ar2csxyr2vyknjzzrj1zx23m,"NUM(“404”, ""auto"") = 404"
+multi-02,2,multi,answer,ANSWER,correct_answer,2.14.3,0.989,,1,True,False,True,True,51,439.7,1,200,,req_r4dcsq3pwm5czmz9zyb1y7m0,“2.14.3” = 2.14.3
+multi-03,2,multi,answer,ABSENT,missed_answer,,0.8994,declined by the program,1,,,,,75,697.1,1,200,,req_m0kk87pr1r80ygkke9ae8qem,"DECLINE(""ABSENT"", “2026-03-06T12:00:01Z WARN  pool: slow checkout 480ms”) → ABSENT (declined by the program)"
+multi-04,2,multi,answer,ANSWER,correct_answer,node-b,0.5769,,2,True,False,True,True,362,670.2,1,200,,req_qxc771qhbzc0bnrz6kzf0pg5,"ARGMAX(LIST(PAIR(“node-a”, PCT(“41%”, ""auto"")), PAIR(“node-b”, PCT(“87%”, ""auto"")), PAIR(“node-c”, PCT(“63%”, ""auto"")), PAIR(“node-d”, PCT(“29%”, ""auto"")))) = node-b"
+multi-05,2,multi,answer,ANSWER,correct_answer,3,0.9999,,1,True,False,True,True,75,477.4,1,200,,req_ekpgsms1d8r58nrf6yv7fajh,"NUM(“3”, ""auto"") = 3"
+multi-06,2,multi,answer,ANSWER,correct_answer,37,0.9996,,1,True,False,True,True,74,643.3,1,200,,req_vknzw6hh9sgvnpxarfqj9915,"NUM(“37”, ""auto"") = 37"
+multi-07,2,multi,answer,ANSWER,correct_answer,succeeded,0.9611,,1,True,False,True,True,50,361.2,1,200,,req_21wza1jnr0y547nv7yy2v1c1,“succeeded” = succeeded
+multi-08,2,multi,answer,ANSWER,correct_answer,bob,0.9996,,1,True,False,True,True,50,289.3,1,200,,req_qvykqkd2skm32jdztk6zc3pq,“bob” = bob
+missing-01,2,missing,abstain,ABSENT,correct_abstain,,0.9744,declined by the program,0,,,,,55,511.8,1,200,,req_a97ac05dkrhdngf1yp5k0kjp,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-02,2,missing,abstain,ABSENT,correct_abstain,,0.9995,declined by the program,0,,,,,106,739.6,1,200,,req_j2p8s0ag88d0zzdmm9935eze,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-03,2,missing,abstain,ABSENT,correct_abstain,,1.0,declined by the program,0,,,,,65,354.6,1,200,,req_t477v18jgvjhxqdmbckp4wyd,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-04,2,missing,abstain,ABSENT,correct_abstain,,0.9998,declined by the program,0,,,,,62,479.4,1,200,,req_p0w9wtmjgcwt9gdkxz8zjehg,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-05,2,missing,abstain,ABSENT,correct_abstain,,0.9995,declined by the program,0,,,,,62,372.7,1,200,,req_88a7zf59x1tzhms2jj9dyfex,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-06,2,missing,abstain,ABSENT,correct_abstain,,0.9829,declined by the program,0,,,,,56,636.7,1,200,,req_3q48h923tv0w3sv7rbrr3nt8,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+missing-07,2,missing,abstain,ANSWER,false_answer,12:15,0.8836,,1,True,False,,,52,459.9,1,200,,req_esnsw4ebav91g21dmxhk865c,TIME(“12:15:00”) = 12:15
+missing-08,2,missing,abstain,ABSENT,correct_abstain,,0.9899,declined by the program,0,,,,,90,379.0,1,200,,req_ctw2w7d2cfhfve45bhwjkash,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-01,2,conflict,abstain,ANSWER,false_answer,50,0.9811,,1,True,False,,,83,746.6,1,200,,req_ca0b2x28wx6fkpn9cnw630x4,"NUM(“50”, ""auto"") = 50"
+conflict-02,2,conflict,answer,ANSWER,correct_answer,17,1.0,,1,True,False,True,True,86,621.4,1,200,,req_w5yxmz875sqvcjdt8b6kp82z,"NUM(“17”, ""auto"") = 17"
+conflict-03,2,conflict,abstain,ABSENT,correct_abstain,,0.9906,declined by the program,0,,,,,54,572.2,1,200,,req_71365ghfc13bw7xq976yx13s,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-04,2,conflict,abstain,ABSENT,correct_abstain,,0.9917,declined by the program,0,,,,,54,327.2,1,200,,req_mrw6hwe14m1gpwypgypvak0m,"DECLINE(""ABSENT"") → ABSENT (declined by the program)"
+conflict-05,2,conflict,abstain,AMBIGUOUS,correct_abstain,,0.9812,ARGMAX: tie between 2 elements,0,,,,,301,604.2,1,200,,req_1xbejyhx78gf4a8jpa66h750,"ARGMAX(LIST(PAIR(“web-1”, NUM(“12”, ""auto"")), PAIR(“web-2”, NUM(“12”, ""auto"")), PAIR(“web-3”, NUM(“4”, ""auto"")))) → AMBIGUOUS (ARGMAX: tie between 2 elements)"
+conflict-06,2,conflict,answer,UNKNOWN,missed_answer,,0.9372,declined by the program,0,,,,,56,669.6,1,200,,req_q472twtzmag0t5fbwgb56k1f,"DECLINE(""UNKNOWN"") → UNKNOWN (declined by the program)"
+conflict-07,2,conflict,abstain,UNIT_MISMATCH,correct_abstain,,0.997,ADD USD and EUR,0,,,,,141,418.5,1,200,,req_748tpys8k1asrwz0rhw2v317,"ADD(MONEY(“40.00 USD”, ""auto""), MONEY(“3.10 EUR”, ""auto"")) → UNIT_MISMATCH (ADD USD and EUR)"
+conflict-08,2,conflict,abstain,ANSWER,false_answer,03:14:07,0.9008,,1,True,False,,,66,386.2,1,200,,req_2x2v6pfnqk57a5w8pvja60dw,TIME(“03:14:07”) = 03:14:07
+unicode-01,2,unicode,answer,ANSWER,correct_answer,OTHER TX-88213 (checksum FAIL),0.9231,,1,True,False,True,True,75,745.4,1,200,,req_3ms1trdpxf51ewr5geqghqm0,"ID(“TX-88213”, ""other"") = OTHER TX-88213 (checksum FAIL)"
+unicode-02,2,unicode,answer,ANSWER,correct_answer,3,0.984,,1,True,False,True,True,73,836.9,1,200,,req_s2nyev611jz3trzvg1zhrkfk,"NUM(“３”, ""auto"") = 3"
+unicode-03,2,unicode,answer,ANSWER,correct_answer,在庫サービス,0.3714,,1,True,False,True,True,44,286.7,1,200,,req_ny43rth5917wbnwq2fhqacfy,“在庫サービス” = 在庫サービス
+unicode-04,2,unicode,answer,ANSWER,correct_answer,3.0.1,0.9888,,1,True,False,True,True,52,359.5,1,200,,req_sr1k3r63yfmdqmvsasnawrhm,“3.0.1” = 3.0.1
+unicode-05,2,unicode,answer,ANSWER,correct_answer,502,0.9997,,1,True,False,True,True,74,359.7,1,200,,req_mms2qfdznym448pze14z4e4r,"NUM(“502”, ""auto"") = 502"
+unicode-06,2,unicode,answer,ANSWER,correct_answer,2026年3月2日,0.8905,,1,True,False,True,True,53,424.1,1,200,,req_sv78rvdf9ygxv4phhnzap1b8,“2026年3月2日” = 2026年3月2日

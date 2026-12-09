@@ -1,0 +1,3 @@
+case_id,outcome,question,returned_value,returned_evidence_quotes,evidence_label(supports|partial|irrelevant|none),reviewer_notes
+simple-08,correct_answer,What is the trace ID of the failed charge?,a91f0c7e4b2d4e58,a91f0c7e4b2d4e58,,
+unicode-01,correct_answer,取引IDは何ですか？,TX-88213,TX-88213,,
